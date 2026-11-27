@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "DSHA 精选",
+  "plugins": [
+    {
+      "id": "code-review",
+      "name": "代码评审",
+      "description": "先判断能不能跑，再看会不会悄悄出错，最后才是可读性。每条都指位置、给改法。",
+      "version": "1.0.0",
+      "author": "cmbh0",
+      "kind": "skill",
+      "url": "https://github.com/cmbh0/dsha-market/raw/main/packages/code-review.zip",
+      "homepage": "https://github.com/cmbh0/dsha-market",
+      "tags": ["开发", "评审"]
+    },
+    {
+      "id": "weekly-report",
+      "name": "周报",
+      "description": "把这一周的提交、笔记、对话整理成能直接发出去的周报：做完了 / 在做 / 卡住了 / 下周。",
+      "version": "1.0.0",
+      "author": "cmbh0",
+      "kind": "skill",
+      "url": "https://github.com/cmbh0/dsha-market/raw/main/packages/weekly-report.zip",
+      "homepage": "https://github.com/cmbh0/dsha-market",
+      "tags": ["写作", "工作流"]
+    },
+    {
+      "id": "prompt-tuner",
+      "name": "需求澄清",
+      "description": "把一句含糊的要求改写成能直接动手的规格：对象、范围、验收、边界，先猜再确认。",
+      "version": "1.0.0",
+      "author": "cmbh0",
+      "kind": "skill",
+      "url": "https://github.com/cmbh0/dsha-market/raw/main/packages/prompt-tuner.zip",
+      "homepage": "https://github.com/cmbh0/dsha-market",
+      "tags": ["提示词", "协作"]
+    }
+  ]
+}
