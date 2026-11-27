@@ -9,7 +9,7 @@
       "version": "1.0.0",
       "author": "cmbh0",
       "kind": "skill",
-      "url": "https://github.com/cmbh0/dsha-market/raw/main/packages/code-review.zip",
+      "url": "https://cdn.jsdelivr.net/gh/cmbh0/dsha-market@main/packages/code-review.zip",
       "homepage": "https://github.com/cmbh0/dsha-market",
       "tags": ["开发", "评审"]
     },
@@ -20,7 +20,7 @@
       "version": "1.0.0",
       "author": "cmbh0",
       "kind": "skill",
-      "url": "https://github.com/cmbh0/dsha-market/raw/main/packages/weekly-report.zip",
+      "url": "https://cdn.jsdelivr.net/gh/cmbh0/dsha-market@main/packages/weekly-report.zip",
       "homepage": "https://github.com/cmbh0/dsha-market",
       "tags": ["写作", "工作流"]
     },
@@ -31,7 +31,7 @@
       "version": "1.0.0",
       "author": "cmbh0",
       "kind": "skill",
-      "url": "https://github.com/cmbh0/dsha-market/raw/main/packages/prompt-tuner.zip",
+      "url": "https://cdn.jsdelivr.net/gh/cmbh0/dsha-market@main/packages/prompt-tuner.zip",
       "homepage": "https://github.com/cmbh0/dsha-market",
       "tags": ["提示词", "协作"]
     }

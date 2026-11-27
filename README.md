@@ -7,6 +7,20 @@ index.json                  ← 应用拉取的就是它
 packages/<id>.zip           ← 每个插件一个包，顶层是 <id>/SKILL.md
 ```
 
+应用里的默认索引走 jsDelivr（国内可达）：
+
+```
+https://cdn.jsdelivr.net/gh/cmbh0/dsha-market@main/index.json
+```
+
+GitHub 原生地址同样可用，只是部分网络下会更慢：
+
+```
+https://raw.githubusercontent.com/cmbh0/dsha-market/main/index.json
+```
+
+> jsDelivr 对 `@main` 有十几分钟到十几小时的缓存。刚推的改动没出现，等一下再刷新。
+
 ## 索引格式
 
 ```json
